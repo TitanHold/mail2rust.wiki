@@ -8,7 +8,7 @@ In `mail2rust v3.5.0`, the **`mail2rust-outlook`** workspace crate adds dedicate
 
 Inspects legacy Outlook `.NK2` binary caches and modern Outlook `Stream_Autocomplete_*.dat` files without requiring Microsoft Outlook:
 
-- **Read-Only Inspection (`mail2rust nk2 inspect`)**: Decodes binary property tags (display name, SMTP address, address type `EX`/`SMTP`, search string, drop-down weight, entry flags) into `guap-table` views with `GetNir` filtering and 7-format `guap-export` outputs (`csv`, `tsv`, `json`, `jsonl`, `html`, `html-vertical`, `markdown`).
+- **Read-Only Inspection (`mail2rust nk2 inspect`)**: Decodes binary property tags (display name, SMTP address, address type `EX`/`SMTP`, search string, drop-down weight, entry flags) into `guap-table` views with `GuapQuery` filtering and 7-format `guap-export` outputs (`csv`, `tsv`, `json`, `jsonl`, `html`, `html-vertical`, `markdown`).
 - **Policy-Gated Editing (`mail2rust nk2 edit`)**: Supports `--dry-run` preview or explicit `-y` / `--allow-mutating` confirmation before modifying `.NK2` / `Stream_Autocomplete_*.dat` files on disk.
 - **MCP Tools**: `mail2rust_nk2_inspect` (read-only) and `mail2rust_nk2_edit` (mutating, policy-gated).
 
