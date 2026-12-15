@@ -12,6 +12,16 @@ Welcome to the official documentation hub for **`mail2rust` (`v3.5.0`)** — a *
 
 > **Platform Support:** Windows (`x86_64`) and Linux (`x86_64`). macOS is currently not supported for the time being.
 
+<!-- GUAP-ALPHA-START -->
+## v1 Alpha Pre-Release & Screenshots
+
+- **Initial v1 Alpha Release (`2026.12.15-5896`)**: [Mail2Rust v1 Alpha (2026.12.15-5896)](https://github.com/TitanHold/mail2rust/releases/tag/2026.12.15-5896) *(Windows `x86_64` static CRT + Linux `x86_64`; macOS not currently supported; Windows Sandbox verified `20/20`)*.
+
+| Native Win32 (`mail2rust-win32.exe`) | Cross-Platform Iced 0.14 (`mail2rust-iced`) |
+| :---: | :---: |
+| ![mail2rust Win32 GUI](https://raw.githubusercontent.com/TitanHold/mail2rust/main/docs/screenshots/mail2rust-win32.png) | ![mail2rust Iced GUI](https://raw.githubusercontent.com/TitanHold/mail2rust/main/docs/screenshots/mail2rust-iced.png) |
+<!-- GUAP-ALPHA-END -->
+
 ---
 
 ## `*2rust` Architecture & Tooling Reference
