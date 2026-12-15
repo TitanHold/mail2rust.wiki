@@ -10,6 +10,8 @@ Welcome to the official documentation hub for **`mail2rust` (`v3.5.0`)** — a *
 - **Current Version:** `3.5.0` (`Rust 2024 Edition`, requires Rust `1.89+`)
 - **License:** Apache-2.0
 
+> **Platform Support:** Windows (`x86_64`) and Linux (`x86_64`). macOS is currently not supported for the time being.
+
 ---
 
 ## `*2rust` Architecture & Tooling Reference
