@@ -1,5 +1,6 @@
 # `mail2rust` Project Wiki
 
+> [!WARNING]
 > **Status: Active Development — Not Ready for Public Use.** This project is under active pre-release development; APIs, CLI flags, schemas, and packaging may change without notice.
 
 Welcome to the official documentation hub for **`mail2rust` (`v3.5.0`)** — a **100% pure-Rust `[MS-PST]` container engine, universal mailbox migration suite, forensic eDiscovery toolkit, dual desktop studio (`WinSafe Win32` + `Iced 0.14`), CLI orchestrator, and Model Context Protocol (MCP) server**.
@@ -41,7 +42,7 @@ Welcome to the official documentation hub for **`mail2rust` (`v3.5.0`)** — a *
 * **[JMAP Protocol Specification](JMAP-Protocol-Specification)**: Overview of RFC 8620 (JMAP Core) and RFC 8621 (JMAP Mail) and why JMAP is vastly superior to IMAP for high-volume exports.
 * **[MCP Server Guide](MCP-Server-Guide)**: Complete 15-tool (`8` read-only + `7` mutating) `mail2rust-mcp` agent reference and walkthrough.
 
-### 3. Engineering & Client Tuning
+### 3. Internals & Client Tuning
 * **[Migration Best Practices and Tuning](Migration-Best-Practices-and-Tuning)**: Algorithmic mitigation strategies, adaptive exponential backoff, concurrency clamping, UID range paging, and non-destructive inspection (`BODY.PEEK[]`).
 * **[Cross-Engine Compatibility and Checkpoints](Cross-Engine-Compatibility-and-Checkpoints)**: The decoupled interoperability contract, JSON checkpoints, SQLite WAL state cache, and test harness parity between Python (`mail2mail`) and Rust (`mail2rust`).
 
