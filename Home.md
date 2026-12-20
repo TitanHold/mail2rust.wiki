@@ -52,11 +52,10 @@ Welcome to the official documentation hub for **`mail2rust` (`v3.5.0`)** — a *
 ### 2. Modern Protocols & Alternative Pathways
 * **[Alternative Export Pathways](Alternative-Export-Pathways)**: Bypassing IMAP bottlenecks completely via modern APIs (JMAP, Microsoft Graph, Gmail REST), official bulk archives (Google Takeout, Apple Privacy, Yahoo Privacy), and local client caches (`.ost`, `.emlx`).
 * **[JMAP Protocol Specification](JMAP-Protocol-Specification)**: Overview of RFC 8620 (JMAP Core) and RFC 8621 (JMAP Mail) and why JMAP is vastly superior to IMAP for high-volume exports.
-* **[MCP Server Guide](MCP-Server-Guide)**: Complete 15-tool (`8` read-only + `7` mutating) `mail2rust-mcp` agent reference and walkthrough.
 
 ### 3. Internals & Client Tuning
 * **[Migration Best Practices and Tuning](Migration-Best-Practices-and-Tuning)**: Algorithmic mitigation strategies, adaptive exponential backoff, concurrency clamping, UID range paging, and non-destructive inspection (`BODY.PEEK[]`).
-* **[Cross-Engine Compatibility and Checkpoints](Cross-Engine-Compatibility-and-Checkpoints)**: The decoupled interoperability contract, JSON checkpoints, SQLite WAL state cache, and test harness parity between Python (`mail2mail`) and Rust (`mail2rust`).
+* **[Cross-Engine Compatibility and Checkpoints](Cross-Engine-Compatibility-and-Checkpoints)**: The decoupled interoperability contract, JSON/JSONL checkpoints, and test harness parity between Python (`mail2mail`) and Rust (`mail2rust`).
 
 ### 4. Binary Specifications & Format Internals
 * **[MAPI and CFBF Binary Specifications](MAPI-and-CFBF-Binary-Specifications)**: Microsoft Compound File Binary Format ([MS-CFB]), Outlook `.msg` ([MS-OXMSG]), and MAPI property tag specifications without requiring Windows DLLs.
